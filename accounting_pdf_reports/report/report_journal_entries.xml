@@ -68,7 +68,13 @@
                                                 <span t-field="line.name"/>
                                             </td>
                                             <td>
-                                                <span t-field="line.analytic_account_id.display_name"/>
+                                                <t t-foreach="line.analytic_distribution or {}" t-as="key">
+                                                    <t t-set="cuentas" t-value="line.env['account.analytic.account'].browse([int(i) for i in key.split(',')]).exists()"/>
+                                                    <div>
+                                                        <span t-out="', '.join(cuentas.mapped('display_name'))"/>
+                                                        (<span t-out="'%g' % key_value"/>%)
+                                                    </div>
+                                                </t>
                                             </td>
                                             <td class="text-end">
                                                 <span t-field="line.debit"
