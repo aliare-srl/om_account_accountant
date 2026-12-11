@@ -19,3 +19,4 @@ Definir los niveles de seguimiento: días de atraso y acción de cada uno.
 
 ## Cambios
 - 1.0.2: se quita "Agrupar por → Followup Level", que daba error.
+- 1.0.3: se corrige la traducción al español de Argentina (es_AR), que no se cargaba por un error de formato. Los menús y campos del módulo se ven en español.
