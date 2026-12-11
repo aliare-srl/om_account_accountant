@@ -55,8 +55,6 @@
                 <xpath expr="//group[1]" position="inside">
                     <filter string="Follow-up Responsible" name="responsibe"
                             context="{'group_by':'payment_responsible_id'}"/>
-                    <filter string="Followup Level" name="followup_level"
-                            context="{'group_by':'latest_followup_level_id'}"/>
                 </xpath>
             </field>
         </record>
